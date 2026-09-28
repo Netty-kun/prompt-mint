@@ -13,6 +13,8 @@ from prompthash_server_sdk import (
 from .support import RecordingSleep, StubTransport, json_response
 
 
+import utils.transport
+import utils.session
 def make_client(transport, **overrides):
     sleep = RecordingSleep()
     config = {
